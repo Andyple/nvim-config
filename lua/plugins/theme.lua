@@ -1,1 +1,6 @@
-/home/andy/.config/omarchy/current/theme/neovim.lua
+return {
+  "LazyVim/LazyVim",
+  opts = {
+    colorscheme = "nord",
+  },
+}
